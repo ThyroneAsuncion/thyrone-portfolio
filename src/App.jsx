@@ -1,9 +1,15 @@
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+
 function App() {
   return (
-    <div className="min-h-screen bg-zinc-900 flex items-center justify-center">
-      <h1 className="text-5xl font-bold text-orange-400">Tailwind works!</h1>
-    </div>
-  )
+    <>
+      <Navbar />
+      <main>
+        <Hero />
+      </main>
+    </>
+  );
 }
 
-export default App
+export default App;

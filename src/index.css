@@ -1,1 +1,52 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;500&display=swap");
 @import "tailwindcss";
+
+@theme {
+  --color-ink: #1b1c20;
+  --color-panel: #24262b;
+  --color-line: #3a3c43;
+  --color-mist: #b4b7c0;
+  --color-neon-orange: #ff6a1a;
+  --color-neon-green: #39ff88;
+  --color-neon-yellow: #ffd23f;
+  --color-neon-blue: #3ea6ff;
+  --color-neon-red: #ff4d5e;
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-ink);
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-ink);
+  color: #f2f2f4;
+  font-family: var(--font-display);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-neon-green);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--color-neon-orange);
+  color: var(--color-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
