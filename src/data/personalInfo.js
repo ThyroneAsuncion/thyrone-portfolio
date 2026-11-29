@@ -5,7 +5,7 @@ export const personalInfo = {
     course: "BS Information Technology",
     yearLevel: "3rd Year",
     email: "thyrone.asuncion17@gmail.com",
-    github: "https://github.com/ThyroneAsuncion/ThyroneAsuncion",
+    github: "https://github.com/ThyroneAsuncion",
     tagline:
         "Hi, I'm Thyrone - an IT student and aspiring developer passionate about building practical digital solutions through web and application development.",
 };
