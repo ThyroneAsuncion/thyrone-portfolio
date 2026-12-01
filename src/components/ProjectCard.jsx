@@ -1,55 +1,69 @@
 function ProjectCard({ project, onOpen }) {
+  const cover = project.screenshots[0];
+
   return (
-    <article
-      className={`group flex flex-col rounded-2xl border bg-panel/60 p-6 transition-colors hover:border-neon-orange/60 ${
+    <button
+      type="button"
+      onClick={() => onOpen(project)}
+      aria-label={`View details and screenshots for ${project.title}`}
+      className={`group relative block h-80 w-full overflow-hidden rounded-2xl border bg-panel text-left transition-colors duration-300 hover:border-neon-orange/70 focus-visible:border-neon-orange/70 sm:h-[22rem] ${
         project.featured
-          ? "border-neon-orange/50 shadow-[0_0_40px_-12px] shadow-neon-orange/40 md:col-span-2"
+          ? "border-neon-orange/50 shadow-[0_0_40px_-12px] shadow-neon-orange/40 lg:col-span-2"
           : "border-line"
       }`}
     >
-      <div className="flex flex-wrap items-center gap-3 font-mono text-xs uppercase tracking-[0.18em]">
-        {project.featured && (
-          <span className="rounded-full bg-neon-orange px-3 py-1 font-semibold text-ink">
-            Featured
-          </span>
-        )}
-        <span className="text-neon-green">{project.type}</span>
-        <span className="text-mist">{project.role}</span>
+      {/* Cover image: first screenshot */}
+      {cover ? (
+        <img
+          src={encodeURI(cover)}
+          alt=""
+          loading="lazy"
+          className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+        />
+      ) : (
+        <div className="absolute inset-0 flex items-center justify-center font-mono text-xs uppercase tracking-[0.2em] text-mist/60">
+          Preview coming soon
+        </div>
+      )}
+
+      {project.featured && (
+        <span className="absolute top-4 left-4 rounded-full bg-neon-orange px-3 py-1 font-mono text-xs font-semibold uppercase tracking-[0.18em] text-ink">
+          Featured
+        </span>
+      )}
+
+      {/* Slide-up panel: title peeks by default, full details on hover/focus */}
+      <div className="absolute inset-x-0 bottom-0 translate-y-[calc(100%-6.5rem)] bg-ink/95 p-5 backdrop-blur-sm transition-transform duration-300 ease-out group-hover:translate-y-0 group-focus-visible:translate-y-0">
+        <h3 className="line-clamp-2 font-display text-xl font-extrabold tracking-tight text-white">
+          {project.title}
+        </h3>
+        <p className="mt-1 font-mono text-xs uppercase tracking-[0.18em] text-neon-green">
+          {project.type}
+        </p>
+
+        <p className="mt-4 font-mono text-xs uppercase tracking-[0.18em] text-mist">
+          {project.role}
+        </p>
+        <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-mist">
+          {project.shortDescription}
+        </p>
+
+        <ul className="mt-3 flex flex-wrap gap-1.5">
+          {project.technologies.map((tech) => (
+            <li
+              key={tech}
+              className="rounded-full border border-line px-2.5 py-0.5 font-mono text-[0.7rem] text-mist"
+            >
+              {tech}
+            </li>
+          ))}
+        </ul>
+
+        <span className="mt-4 inline-block font-mono text-xs uppercase tracking-[0.18em] text-neon-orange">
+          View screenshots &rarr;
+        </span>
       </div>
-
-      <h3
-        className={`mt-4 font-display font-extrabold tracking-tight text-white ${
-          project.featured ? "text-3xl sm:text-4xl" : "text-2xl"
-        }`}
-      >
-        {project.title}
-      </h3>
-
-      <p className="mt-3 max-w-2xl leading-relaxed text-mist">
-        {project.shortDescription}
-      </p>
-
-      <ul className="mt-5 flex flex-wrap gap-2">
-        {project.technologies.map((tech) => (
-          <li
-            key={tech}
-            className="rounded-full border border-line px-3 py-1 font-mono text-xs text-mist"
-          >
-            {tech}
-          </li>
-        ))}
-      </ul>
-
-      <div className="mt-6 pt-2">
-        <button
-          type="button"
-          onClick={() => onOpen(project)}
-          className="rounded-full border border-neon-orange/60 px-5 py-2 text-sm font-semibold text-neon-orange transition hover:bg-neon-orange/10"
-        >
-          View details
-        </button>
-      </div>
-    </article>
+    </button>
   );
 }
 
