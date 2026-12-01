@@ -22,7 +22,7 @@ export const projects = [
     ],
     github: "",
     liveDemo: "",
-    screenshots: [],
+    screenshots: ["/screenshots/NEULIB 1.png", "/screenshots/NEULIB 2.png"],
   },
   {
     id: "pcgo",
@@ -47,7 +47,7 @@ export const projects = [
     ],
     github: "",
     liveDemo: "",
-    screenshots: [],
+    screenshots: ["/screenshots/PCGO 1.png", "/screenshots/PCGO 2.png", "/screenshots/PCGO 3.png", "/screenshots/PCGO 4.png", "/screenshots/PCGO 5.png"],
   },
   {
     id: "ulaf",
@@ -72,15 +72,15 @@ export const projects = [
     ],
     github: "",
     liveDemo: "",
-    screenshots: [],
+    screenshots: ["/screenshots/ULAF 1.jpg", "/screenshots/ULAF 2.jpg", "/screenshots/ULAF 3.jpg", "/screenshots/ULAF 4.jpg", "/screenshots/ULAF 5.jpg"],
   },
   {
     id: "utilities-duo",
-    title: "Utilities Duo",
+    title: "Utilities Tool",
     shortDescription:
       "A group academic project built with Python and SQLite.",
     description:
-      "Utilities Duo is a group academic project built with Python and SQLite.",
+      "Utilities Tool is a group academic project built with Python and SQLite.",
     type: "Group academic project",
     role: "Team Member",
     featured: false,
@@ -95,7 +95,7 @@ export const projects = [
     ],
     github: "",
     liveDemo: "",
-    screenshots: [],
+    screenshots: ["/screenshots/Utilities 1.png", "/screenshots/Utilities 2.png", "/screenshots/Utilities 3.png", "/screenshots/Utilities 4.png", "/screenshots/Utilities 5.png"],
   },
   {
     id: "sales-management-system",
@@ -111,6 +111,6 @@ export const projects = [
     contributions: ["Authentication implementation and related work"],
     github: "",
     liveDemo: "",
-    screenshots: [],
+    screenshots: ["/screenshots/SMS 1.png"],
   },
 ];
