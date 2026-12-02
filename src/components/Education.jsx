@@ -11,15 +11,25 @@ function Education() {
           {education.map((item) => (
             <article
               key={`${item.school}-${item.degree}`}
-              className="rounded-2xl border border-line bg-panel/60 p-6 sm:p-8"
+              className="overflow-hidden rounded-2xl border border-line bg-panel/60 sm:flex"
             >
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-neon-green">
-                {item.level}
-              </p>
-              <h3 className="mt-3 font-display text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
-                {item.school}
-              </h3>
-              <p className="mt-2 text-lg text-mist">{item.degree}</p>
+              {item.image && (
+                <img
+                  src={item.image}
+                  alt={`${item.school} campus`}
+                  loading="lazy"
+                  className="h-48 w-full object-cover sm:h-auto sm:w-80 sm:shrink-0"
+                />
+              )}
+              <div className="flex flex-col justify-center p-6 sm:p-8">
+                <p className="font-mono text-xs uppercase tracking-[0.2em] text-neon-green">
+                  {item.level}
+                </p>
+                <h3 className="mt-3 font-display text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
+                  {item.school}
+                </h3>
+                <p className="mt-2 text-lg text-mist">{item.degree}</p>
+              </div>
             </article>
           ))}
         </div>

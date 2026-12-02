@@ -12,8 +12,8 @@ function Contact() {
         <SectionHeading label="Contact" title="Let's talk." />
 
         <p className="max-w-xl text-lg leading-relaxed text-mist">
-          The best way to reach me is by email. You can also see my code on
-          GitHub.
+          The best way to reach me is by email. You can also find me on
+          LinkedIn or see my code on GitHub.
         </p>
 
         <a
@@ -23,7 +23,15 @@ function Contact() {
           {personalInfo.email}
         </a>
 
-        <div className="mt-8">
+        <div className="mt-8 flex flex-wrap gap-4">
+          <a
+            href={personalInfo.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full border border-neon-blue/60 px-6 py-3 font-semibold text-neon-blue transition hover:-translate-y-0.5 hover:bg-neon-blue/10"
+          >
+            View my LinkedIn
+          </a>
           <a
             href={personalInfo.github}
             target="_blank"

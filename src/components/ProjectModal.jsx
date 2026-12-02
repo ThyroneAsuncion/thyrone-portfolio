@@ -112,15 +112,6 @@ function ModalContent({ project, onClose }) {
           </p>
 
           <h4 className="mt-8 font-mono text-xs uppercase tracking-[0.2em] text-neon-orange">
-            Contributions
-          </h4>
-          <ul className="mt-3 list-disc space-y-1 pl-5 text-mist marker:text-neon-green">
-            {project.contributions.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
-
-          <h4 className="mt-8 font-mono text-xs uppercase tracking-[0.2em] text-neon-orange">
             Technologies
           </h4>
           <ul className="mt-3 flex flex-wrap gap-2">
@@ -131,6 +122,15 @@ function ModalContent({ project, onClose }) {
               >
                 {tech}
               </li>
+            ))}
+          </ul>
+
+          <h4 className="mt-8 font-mono text-xs uppercase tracking-[0.2em] text-neon-orange">
+            Contributions
+          </h4>
+          <ul className="mt-3 list-disc space-y-1 pl-5 text-mist marker:text-neon-green">
+            {project.contributions.map((item) => (
+              <li key={item}>{item}</li>
             ))}
           </ul>
 
