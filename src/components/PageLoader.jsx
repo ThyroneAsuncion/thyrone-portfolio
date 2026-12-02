@@ -50,17 +50,15 @@ function PageLoader() {
   return (
     <div
       aria-hidden="true"
-      className={`fixed inset-0 z-[60] flex flex-col items-center justify-center bg-ink transition-opacity duration-500 ${
-        fading ? "opacity-0" : "opacity-100"
-      }`}
+      className={`fixed inset-0 z-[60] flex flex-col items-center justify-center bg-ink transition-opacity duration-500 ${fading ? "opacity-0" : "opacity-100"
+        }`}
     >
       {/* Glow made with a gradient instead of a blur filter (much cheaper to draw) */}
       <div className="absolute h-[28rem] w-[28rem] bg-[radial-gradient(circle,rgba(255,106,26,0.28),transparent_65%)]" />
 
       <p
-        className={`relative font-display text-3xl font-extrabold tracking-tight text-white transition duration-700 ease-out sm:text-5xl ${
-          started ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"
-        }`}
+        className={`relative font-display text-3xl font-extrabold tracking-tight text-white transition duration-700 ease-out sm:text-5xl ${started ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"
+          }`}
       >
         {personalInfo.name.split(" ")[0]}
         <span className="text-neon-orange">.</span>
@@ -68,9 +66,8 @@ function PageLoader() {
 
       <div className="relative mt-6 h-0.5 w-40 overflow-hidden rounded-full bg-line">
         <div
-          className={`h-full w-full origin-left bg-linear-to-r from-neon-orange via-neon-yellow to-neon-green transition-transform duration-[1200ms] ease-out will-change-transform ${
-            started ? "scale-x-100" : "scale-x-0"
-          }`}
+          className={`h-full w-full origin-left bg-linear-to-r from-neon-orange via-neon-yellow to-neon-green transition-transform duration-[1200ms] ease-out will-change-transform ${started ? "scale-x-100" : "scale-x-0"
+            }`}
         />
       </div>
     </div>

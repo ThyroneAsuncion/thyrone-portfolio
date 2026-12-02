@@ -54,19 +54,16 @@ function Navbar() {
           className="flex h-10 w-10 flex-col items-center justify-center gap-1.5 md:hidden"
         >
           <span
-            className={`h-0.5 w-6 bg-white transition-transform ${
-              open ? "translate-y-2 rotate-45" : ""
-            }`}
+            className={`h-0.5 w-6 bg-white transition-transform ${open ? "translate-y-2 rotate-45" : ""
+              }`}
           />
           <span
-            className={`h-0.5 w-6 bg-white transition-opacity ${
-              open ? "opacity-0" : ""
-            }`}
+            className={`h-0.5 w-6 bg-white transition-opacity ${open ? "opacity-0" : ""
+              }`}
           />
           <span
-            className={`h-0.5 w-6 bg-white transition-transform ${
-              open ? "-translate-y-2 -rotate-45" : ""
-            }`}
+            className={`h-0.5 w-6 bg-white transition-transform ${open ? "-translate-y-2 -rotate-45" : ""
+              }`}
           />
         </button>
       </nav>
