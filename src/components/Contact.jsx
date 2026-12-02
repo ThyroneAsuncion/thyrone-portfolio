@@ -17,7 +17,9 @@ function Contact() {
         </p>
 
         <a
-          href={`mailto:${personalInfo.email}`}
+          href={`https://mail.google.com/mail/?view=cm&fs=1&to=${personalInfo.email}`}
+          target="_blank"
+          rel="noopener noreferrer"
           className="mt-8 inline-block break-all font-display text-2xl font-extrabold tracking-tight text-white transition-colors hover:text-neon-orange sm:text-4xl"
         >
           {personalInfo.email}

@@ -53,7 +53,9 @@ function Hero() {
             View projects
           </a>
           <a
-            href={`mailto:${personalInfo.email}`}
+            href={`https://mail.google.com/mail/?view=cm&fs=1&to=${personalInfo.email}`}
+            target="_blank"
+            rel="noopener noreferrer"
             className="rounded-full border border-neon-green/60 px-7 py-3 font-semibold text-neon-green transition hover:-translate-y-0.5 hover:bg-neon-green/10"
           >
             Email me
